@@ -15,12 +15,12 @@
 ```
 get /{gender}/{category}
 ```
-
+* Response
 ## 상품상세
 
 
 ```
 get /product/{product_id}
 ```
-
+* Response
 # 장바구니
