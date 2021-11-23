@@ -13,9 +13,14 @@
 ## 상품리스트
 
 ```
-get /${gender}/${category}
+get /{gender}/{category}
 ```
 
 ## 상품상세
+
+
+```
+get /product/{product_id}
+```
 
 # 장바구니
