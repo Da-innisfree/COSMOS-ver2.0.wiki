@@ -16,6 +16,19 @@
 get /{gender}/{category}
 ```
 * Response
+```
+[
+  {
+    product_id
+    product_name
+    product_price
+    product_color
+    사진
+    사진
+  }
+  ...
+]
+```
 ## 상품상세
 
 
