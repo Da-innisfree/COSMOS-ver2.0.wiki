@@ -13,7 +13,7 @@
 ## 상품리스트
 
 ```
-get
+get /${gender}/${category}
 ```
 
 ## 상품상세
