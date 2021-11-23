@@ -19,21 +19,30 @@ get /{gender}/{category}
 ```
 [
   {
-    product_id
-    product_name
-    product_price
-    product_color
-    사진
-    사진
+    "product_id" :
+    "product_name" :
+    "product_price" :
+    "product_color" :
+    "사진" :
+    "사진" :
   }
   ...
 ]
 ```
 ## 상품상세
-
-
 ```
 get /product/{product_id}
 ```
 * Response
+
+```
+{
+  "product_poto" : [ ],
+  "product_name" :
+  "product_price" :
+  "product_detail" : [ ],
+  "product_content" :
+  "product_info" :
+}
+```
 # 장바구니
