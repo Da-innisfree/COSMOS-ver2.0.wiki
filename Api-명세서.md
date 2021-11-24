@@ -46,3 +46,18 @@ get /product/{product_id}
 }
 ```
 # 장바구니
+```
+get /cart/{user_id}
+```
+* Response
+
+```
+[
+  {
+    "product_poto" : [ ],
+    "product_name" :
+?????
+  }
+  ...
+]
+```
