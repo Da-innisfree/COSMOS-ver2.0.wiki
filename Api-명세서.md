@@ -21,7 +21,20 @@ POST /user
 ## 비밀번호 변경
 
 ## 로그인
+```
+POST /user/login
+```
+* Request
+```
+{
+  "user_id":
+  "user_pw":
+}
+```
+* Response
+```
 
+```
 ## 회원 정보
 ```
 get /user/{user_id}
