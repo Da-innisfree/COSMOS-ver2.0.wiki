@@ -1,6 +1,21 @@
 # 회원
 ## 가입
+```
+POST /user
+```
+* Request
+```
+{
+  "user_id":
+  "user_pw":
+  "user_name":
+  "user_phone":
+}
+```
+* Response
+```
 
+```
 ## 아이디 찾기
 
 ## 비밀번호 변경
