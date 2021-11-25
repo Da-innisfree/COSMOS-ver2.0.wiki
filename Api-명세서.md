@@ -82,6 +82,9 @@ get /product/{product_id}
   "product_info" :
 }
 ```
+
+## 추천상품
+
 # 장바구니
 ```
 get /cart/{user_id}
