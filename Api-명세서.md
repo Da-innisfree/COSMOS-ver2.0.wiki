@@ -46,6 +46,17 @@ GET /user/{user_id}
 }
 ```
 ## 아이디 중복 확인
+```http
+POST /user/check/id
+```
+* Request
+```json
+  "user_id":
+```
+* Response
+```
+
+```
 ## 로그아웃
 
 # 상품
