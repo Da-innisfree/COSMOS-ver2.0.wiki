@@ -37,7 +37,7 @@ POST /user/login
 ```
 ## 회원 정보
 ```http
-get /user/{user_id}
+GET /user/{user_id}
 ```
 * Response
 ```json
