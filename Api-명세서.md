@@ -52,7 +52,7 @@ get /user/{user_id}
 ## 상품리스트
 
 ```http
-get /{gender}/{category}
+GET /{gender}/{category}
 ```
 * Response
 ```json
@@ -70,7 +70,7 @@ get /{gender}/{category}
 ```
 ## 상품상세
 ```http
-get /product/{product_id}
+GET /product/{product_id}
 ```
 * Response
 
@@ -91,7 +91,7 @@ get /product/{product_id}
 
 # 장바구니
 ```http
-get /cart/{user_id}
+GET /cart/{user_id}
 ```
 * Response
 
