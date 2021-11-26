@@ -1,10 +1,10 @@
 # 회원
 ## 가입
-```
+```http
 POST /user
 ```
 * Request
-```
+```json
 {
   "user_id":
   "user_pw":
@@ -21,11 +21,11 @@ POST /user
 ## 비밀번호 변경
 
 ## 로그인
-```
+```http
 POST /user/login
 ```
 * Request
-```
+```json
 {
   "user_id":
   "user_pw":
@@ -36,11 +36,11 @@ POST /user/login
 
 ```
 ## 회원 정보
-```
+```http
 get /user/{user_id}
 ```
 * Response
-```
+```json
 {
 
 }
@@ -51,11 +51,11 @@ get /user/{user_id}
 # 상품
 ## 상품리스트
 
-```
+```http
 get /{gender}/{category}
 ```
 * Response
-```
+```json
 [
   {
     "product_id" :
@@ -69,12 +69,12 @@ get /{gender}/{category}
 ]
 ```
 ## 상품상세
-```
+```http
 get /product/{product_id}
 ```
 * Response
 
-```
+```json
 {
   "product_poto" : [ ],
   "product_name" :
@@ -90,12 +90,12 @@ get /product/{product_id}
 ## 상품등록
 
 # 장바구니
-```
+```http
 get /cart/{user_id}
 ```
 * Response
 
-```
+```json
 [
   {
     "product_poto" : [ ],
