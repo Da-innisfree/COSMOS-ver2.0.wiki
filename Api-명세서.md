@@ -55,7 +55,7 @@ POST /user/check/id
 ```
 * Response
 ```
-
+ true or false
 ```
 ## 로그아웃
 
