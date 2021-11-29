@@ -1,7 +1,7 @@
 # 회원
 ## 가입
 ```http
-POST /user
+POST /signup
 ```
 * Request
 ```json
@@ -14,7 +14,7 @@ POST /user
 ```
 * Response
 ```
- 뭔가 토큰
+ true or false
 ```
 ## 아이디 찾기
 
@@ -33,7 +33,7 @@ POST /user/login
 ```
 * Response
 ```
-
+  뭔가 토큰?
 ```
 ## 회원 정보
 ```http
