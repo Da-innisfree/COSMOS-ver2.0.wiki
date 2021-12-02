@@ -72,7 +72,7 @@ GET /{gender}/{category}
     "product_id" :
     "product_name" :
     "product_price" :
-    "product_color" :
+    "product_color" : [중복 제거],
     "사진" :
     "사진" :
   }
@@ -90,7 +90,10 @@ GET /product/{product_id}
   "product_poto" : [ ],
   "product_name" :
   "product_price" :
-  "product_detail" : [ ],
+  "product_detail" : [
+    product_color :
+    ..
+  ],
   "product_content" :
   "product_info" :
 }
