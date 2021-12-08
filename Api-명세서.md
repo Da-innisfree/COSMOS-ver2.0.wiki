@@ -32,8 +32,9 @@ POST /user/login
 }
 ```
 * Response
-```
-  뭔가 토큰?
+```json
+  "token" : 
+  "refreshToken" : 
 ```
 ## 회원 정보
 ```http
