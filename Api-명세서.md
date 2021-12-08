@@ -33,8 +33,10 @@ POST /user/login
 ```
 * Response
 ```json
+{
   "token" : 
   "refreshToken" : 
+}
 ```
 ## 회원 정보
 ```http
