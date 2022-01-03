@@ -23,7 +23,7 @@
 - 503(Service Unavailable) : 외부 서비스가 현재 멈춘 상태 이거나 이용할 수 없는 서비스인 경우
 - 504(Gateway Timeout) : 서버가 게이트웨이 역활을 하고 있으며 적시에 응답을 받을 수 없을 경우(대게 인터넷상의 서버 간의 네트워크 오류이거나 실제 서버의 문제)
   
-조회/갱신/삭제할 대상이 없는 경우에는 404 Not Found 응답
-추가 중 에러 발생시 500 Internal Serve Error 응답
-추가/갱신 삭제시 204 No Content? 201 Created? 응답
-조회 대상이 있을 경우 200 Ok 응답
+조회/갱신/삭제할 대상이 없는 경우에는 404 Not Found 응답  
+추가 중 에러 발생시 500 Internal Serve Error 응답   
+추가/갱신 삭제시 204 No Content? 201 Created? 응답  
+조회 대상이 있을 경우 200 Ok 응답  
