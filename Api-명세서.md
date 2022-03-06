@@ -35,7 +35,7 @@ POST /user/login
 ```json
 {
   "token" : 
-  "refreshToken" : 
+  "userId" : 
 }
 ```
 ## 회원 정보
@@ -45,7 +45,9 @@ GET /user/{user_id}
 * Response
 ```json
 {
-
+  "email" :
+  "name" :
+  "phone" :
 }
 ```
 ## 아이디 중복 확인
