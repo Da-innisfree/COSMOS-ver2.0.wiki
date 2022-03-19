@@ -64,6 +64,16 @@ POST /user/check/id
 ```
 ## 로그아웃
 
+## 주소추가
+```http
+POST /user/address
+```
+
+## 주소조회
+```http
+GET /user/address/{id}
+```
+
 # 상품
 ## 상품리스트
 
